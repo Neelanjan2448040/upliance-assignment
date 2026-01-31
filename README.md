@@ -52,16 +52,18 @@ The system understands human intent, enforces strict constraints (like the One-T
    ```bash
    git clone [https://github.com/Neelanjan2448040/upliance-assignment.git](https://github.com/Neelanjan2448040/upliance-assignment.git)
    cd upliance-assignment
-```
+   ```
 
 2. **Install dependencies:**
    ```bash
    pip install google-generativeai python-dotenv pandas
    ```
 
-3. **Configure Environment**: Create a .env file in the root directory and add: GEMINI_API_KEY=your_actual_api_key_here
+3. **Configure Environment**:
+       Create a .env file in the root directory and add:
+          GEMINI_API_KEY = your_actual_api_key_here
 
-4. **Run the Application:**
+5. **Run the Application:**
    * **Option A: Standard Jupyter Interface**
      ```bash
      jupyter notebook Assignment.ipynb
